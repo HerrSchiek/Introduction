@@ -15,7 +15,7 @@
         }
     </style>
 </head>
-<body class="bg-amber-50 min-h-screen text-slate-900 pb-12 flex flex-col justify-between">
+<body class="bg-amber-50 min-h-screen text-black pb-12 flex flex-col justify-between">
 
     <!-- Header Section -->
     <header class="w-full bg-indigo-600 text-white py-4 px-6 shadow-md">
@@ -64,88 +64,96 @@
                 </div>
             </div>
 
-            <!-- Profile Cards Grid -->
+            <!-- Profile Tiles Grid (Colored tiles, sentence starter small above, standalone item below) -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                 
-                <!-- 1. Name Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-blue-100 text-blue-600 rounded-xl">
+                <!-- 1. Name Tile -->
+                <div class="bg-blue-100 rounded-2xl p-5 shadow-md border-2 border-blue-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-blue-600 rounded-xl shadow-sm">
                         <i data-lucide="user" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-name" class="text-xl md:text-2xl font-bold text-slate-800">My name is...</div>
+                        <div class="text-sm font-semibold text-black">My name is...</div>
+                        <div id="val-name" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
-                <!-- 2. Feeling Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-teal-100 text-teal-600 rounded-xl">
+                <!-- 2. Feeling Tile -->
+                <div class="bg-teal-100 rounded-2xl p-5 shadow-md border-2 border-teal-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-teal-600 rounded-xl shadow-sm">
                         <i data-lucide="smile" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-feeling" class="text-xl md:text-2xl font-bold text-slate-800">I am...</div>
+                        <div class="text-sm font-semibold text-black">I am...</div>
+                        <div id="val-feeling" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
-                <!-- 3. Age Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-amber-100 text-amber-600 rounded-xl">
+                <!-- 3. Age Tile -->
+                <div class="bg-amber-100 rounded-2xl p-5 shadow-md border-2 border-amber-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-amber-600 rounded-xl shadow-sm">
                         <i data-lucide="cake" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-age" class="text-xl md:text-2xl font-bold text-slate-800">I am... years old.</div>
+                        <div class="text-sm font-semibold text-black">I am ... years old.</div>
+                        <div id="val-age" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
-                <!-- 4. Favourite Colour Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-pink-100 text-pink-600 rounded-xl">
+                <!-- 4. Favourite Colour Tile -->
+                <div class="bg-pink-100 rounded-2xl p-5 shadow-md border-2 border-pink-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-pink-600 rounded-xl shadow-sm">
                         <i data-lucide="palette" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-color" class="text-xl md:text-2xl font-bold text-slate-800 flex items-center gap-2">My favourite colour is...</div>
+                        <div class="text-sm font-semibold text-black">My favourite colour is...</div>
+                        <div id="val-color" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5 flex items-center gap-2">...</div>
                     </div>
                 </div>
 
-                <!-- 5. Favourite Number Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-purple-100 text-purple-600 rounded-xl">
+                <!-- 5. Favourite Number Tile -->
+                <div class="bg-purple-100 rounded-2xl p-5 shadow-md border-2 border-purple-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-purple-600 rounded-xl shadow-sm">
                         <i data-lucide="hash" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-number" class="text-xl md:text-2xl font-bold text-slate-800">My favourite number is...</div>
+                        <div class="text-sm font-semibold text-black">My favourite number is...</div>
+                        <div id="val-number" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
-                <!-- 6. Telephone Number Card -->
-                <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4">
-                    <div class="p-3 bg-sky-100 text-sky-600 rounded-xl">
+                <!-- 6. Telephone Number Tile -->
+                <div class="bg-sky-100 rounded-2xl p-5 shadow-md border-2 border-sky-200 flex items-center space-x-4">
+                    <div class="p-3 bg-white/80 text-sky-600 rounded-xl shadow-sm">
                         <i data-lucide="phone" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-phone" class="text-xl md:text-2xl font-bold text-slate-800">My telephone number is...</div>
+                        <div class="text-sm font-semibold text-black">My telephone number is...</div>
+                        <div id="val-phone" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5 font-mono tracking-wider">...</div>
                     </div>
                 </div>
 
-                <!-- LEVEL 2 CARDS -->
+                <!-- LEVEL 2 TILES -->
 
-                <!-- Pet Card (Level 2) -->
-                <div id="card-pet" class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4 hidden">
-                    <div class="p-3 bg-emerald-100 text-emerald-600 rounded-xl">
+                <!-- Pet Tile (Level 2) -->
+                <div id="card-pet" class="bg-emerald-100 rounded-2xl p-5 shadow-md border-2 border-emerald-200 flex items-center space-x-4 hidden">
+                    <div class="p-3 bg-white/80 text-emerald-600 rounded-xl shadow-sm">
                         <i data-lucide="dog" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-pet" class="text-xl md:text-2xl font-bold text-slate-800">I have got a...</div>
+                        <div class="text-sm font-semibold text-black">I have got a...</div>
+                        <div id="val-pet" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
-                <!-- Favourite Food Card (Level 2) -->
-                <div id="card-food" class="bg-white rounded-2xl p-5 shadow-md border-2 border-indigo-50 flex items-center space-x-4 hidden">
-                    <div class="p-3 bg-orange-100 text-orange-600 rounded-xl">
+                <!-- Favourite Food Tile (Level 2) -->
+                <div id="card-food" class="bg-orange-100 rounded-2xl p-5 shadow-md border-2 border-orange-200 flex items-center space-x-4 hidden">
+                    <div class="p-3 bg-white/80 text-orange-600 rounded-xl shadow-sm">
                         <i data-lucide="utensils" class="w-8 h-8"></i>
                     </div>
                     <div class="flex-1">
-                        <div id="val-food" class="text-xl md:text-2xl font-bold text-slate-800">My favourite food is...</div>
+                        <div class="text-sm font-semibold text-black">My favourite food is...</div>
+                        <div id="val-food" class="text-2xl md:text-3xl font-bold text-slate-900 mt-0.5">...</div>
                     </div>
                 </div>
 
@@ -157,10 +165,10 @@
                     <span class="text-2xl">🗣️</span>
                     <h3 class="text-lg font-bold text-amber-900">Partner Task & Question Cheat Sheet</h3>
                 </div>
-                <div id="task-box" class="text-amber-950 font-semibold mb-3 text-base md:text-lg">
+                <div id="task-box" class="text-black font-semibold mb-3 text-base md:text-lg">
                     "Introduce yourself to your partner!"
                 </div>
-                <div class="bg-white/80 rounded-xl p-3 text-sm text-slate-800 space-y-1 border border-amber-200">
+                <div class="bg-white/80 rounded-xl p-3 text-sm text-black space-y-1 border border-amber-200">
                     <p class="font-bold text-indigo-700">Questions you can ask your partner:</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-1">
                         <p>• What's your name?</p>
@@ -332,26 +340,28 @@
 
             currentProfile = { name, feeling, age, color, number, phone, pet, food, avatar };
 
-            // Render UI
+            // Render UI (standalone items below small black sentence starters)
             elAvatar.innerText = avatar;
             elSpeakingIntro.innerText = `My name is ${name}.`;
 
-            elName.innerHTML = `My name is <span class="text-indigo-600">${name}</span>.`;
-            elFeeling.innerHTML = `I am <span class="text-teal-600">${feeling}</span>.`;
-            elAge.innerHTML = `I am <span class="text-amber-600">${age}</span> years old.`;
-            
-            const colorDot = colorHexMap[color] ? `<span class="w-5 h-5 rounded-full inline-block border border-slate-300 shadow-sm" style="background-color: ${colorHexMap[color]}"></span>` : '';
-            elColor.innerHTML = `My favourite colour is <span class="text-pink-600 flex items-center gap-1.5">${color} ${colorDot}</span>.`;
-            
-            elNumber.innerHTML = `My favourite number is <span class="text-purple-600">${number}</span>.`;
-            elPhone.innerHTML = `My telephone number is <span class="text-sky-600 font-mono tracking-wider">${phone}</span>.`;
-            
+            elName.textContent = name;
+            elFeeling.textContent = feeling;
+            elAge.textContent = age;
+
+            const colorDot = colorHexMap[color]
+                ? `<span class="w-5 h-5 rounded-full inline-block border border-slate-400 shadow-sm" style="background-color: ${colorHexMap[color]}"></span>`
+                : '';
+            elColor.innerHTML = `<span>${color}</span>${colorDot}`;
+
+            elNumber.textContent = number;
+            elPhone.textContent = phone;
+
             if (currentLevel === 2) {
-                elPet.innerHTML = `I have got a <span class="text-emerald-600">${pet}</span>.`;
-                elFood.innerHTML = `My favourite food is <span class="text-orange-600">${food}</span>.`;
+                elPet.textContent = pet;
+                elFood.textContent = food;
             }
 
-            elTaskBox.innerText = `"${task}"`;
+            elTaskBox.textContent = `"${task}"`;
         }
 
         // Text-to-Speech (Listen Aloud)
