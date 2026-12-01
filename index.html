@@ -122,7 +122,6 @@
                             <i class="fa-solid fa-user"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-amber-700 uppercase tracking-wider block">1. Name</span>
                             <span class="text-black text-sm italic font-medium">"Hello! My name is..."</span>
                             <div id="val-name" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
                         </div>
@@ -136,22 +135,20 @@
                             <i class="fa-solid fa-cake-candles"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-purple-700 uppercase tracking-wider block">2. Alter (Age)</span>
                             <span class="text-black text-sm italic font-medium">"I am ... years old."</span>
                             <div id="val-age" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- 3. Favorite Color -->
+                <!-- 3. Favourite Colour -->
                 <div id="card-color" class="attribute-card bg-emerald-50/80 border-2 border-emerald-200 p-4 rounded-2xl flex items-center justify-between shadow-sm">
                     <div class="flex items-center gap-3">
                         <div class="w-12 h-12 bg-emerald-400 text-emerald-900 rounded-xl flex items-center justify-center text-xl shadow-sm font-bold">
                             <i class="fa-solid fa-palette"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider block">3. Lieblingsfarbe (Favorite Colour)</span>
-                            <span class="text-black text-sm italic font-medium">"My favorite color is..."</span>
+                            <span class="text-black text-sm italic font-medium">"My favourite colour is..."</span>
                             <div class="flex items-center gap-2 mt-0.5">
                                 <div id="colorBadge" class="w-5 h-5 rounded-full border-2 border-white shadow-sm bg-slate-300"></div>
                                 <div id="val-color" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
@@ -160,29 +157,40 @@
                     </div>
                 </div>
 
-                <!-- 4. Favorite Number -->
+                <!-- 4. Favourite Number -->
                 <div id="card-number" class="attribute-card bg-rose-50/80 border-2 border-rose-200 p-4 rounded-2xl flex items-center justify-between shadow-sm">
                     <div class="flex items-center gap-3">
                         <div class="w-12 h-12 bg-rose-400 text-rose-900 rounded-xl flex items-center justify-center text-xl shadow-sm font-bold">
                             <i class="fa-solid fa-hashtag"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-rose-700 uppercase tracking-wider block">4. Lieblingszahl (Favorite Number)</span>
-                            <span class="text-black text-sm italic font-medium">"My favorite number is..."</span>
+                            <span class="text-black text-sm italic font-medium">"My favourite number is..."</span>
                             <div id="val-number" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- 5. Favorite Pet (Level 2 Only) -->
+                <!-- 5. Telephone Number -->
+                <div id="card-phone" class="attribute-card bg-indigo-50/80 border-2 border-indigo-200 p-4 rounded-2xl flex items-center justify-between shadow-sm">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-indigo-400 text-indigo-900 rounded-xl flex items-center justify-center text-xl shadow-sm font-bold">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <span class="text-black text-sm italic font-medium">"My telephone number is..."</span>
+                            <div id="val-phone" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Favourite Pet (Level 2 Only) -->
                 <div id="card-pet" class="attribute-card bg-teal-50/80 border-2 border-teal-200 p-4 rounded-2xl flex items-center justify-between shadow-sm hidden">
                     <div class="flex items-center gap-3">
                         <div class="w-12 h-12 bg-teal-400 text-teal-900 rounded-xl flex items-center justify-center text-xl shadow-sm font-bold">
                             <i class="fa-solid fa-paw"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-teal-700 uppercase tracking-wider block">5. Lieblingstier (Pet)</span>
-                            <span class="text-black text-sm italic font-medium">"I have a... / My favorite pet is..."</span>
+                            <span class="text-black text-sm italic font-medium">"I have a... / My favourite pet is..."</span>
                             <div class="flex items-center gap-2 mt-0.5">
                                 <span id="val-pet-icon" class="text-xl">🐶</span>
                                 <div id="val-pet" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
@@ -191,15 +199,14 @@
                     </div>
                 </div>
 
-                <!-- 6. Favorite Food (Level 2 Only) -->
+                <!-- 7. Favourite Food (Level 2 Only) -->
                 <div id="card-food" class="attribute-card bg-orange-50/80 border-2 border-orange-200 p-4 rounded-2xl flex items-center justify-between shadow-sm hidden">
                     <div class="flex items-center gap-3">
                         <div class="w-12 h-12 bg-orange-400 text-orange-900 rounded-xl flex items-center justify-center text-xl shadow-sm font-bold">
                             <i class="fa-solid fa-utensils"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-orange-700 uppercase tracking-wider block">6. Lieblingsessen (Food)</span>
-                            <span class="text-black text-sm italic font-medium">"My favorite food is..."</span>
+                            <span class="text-black text-sm italic font-medium">"My favourite food is..."</span>
                             <div class="flex items-center gap-2 mt-0.5">
                                 <span id="val-food-icon" class="text-xl">🍕</span>
                                 <div id="val-food" class="text-xl md:text-2xl font-bold text-slate-800 font-mono">...</div>
@@ -211,7 +218,7 @@
             </div>
         </div>
 
-        <!-- Full Speaking Helper Box -->
+        <!-- Single Speaking Helper Box -->
         <div class="mt-6 bg-white/70 backdrop-blur-md rounded-2xl p-4 border border-indigo-100 shadow-md">
             <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="text-base font-bold text-indigo-900 flex items-center gap-2">
@@ -223,23 +230,7 @@
                 </button>
             </div>
             <div id="speechHelperText" class="text-black text-sm md:text-base font-medium leading-relaxed bg-indigo-50/50 p-3 rounded-xl border border-indigo-100">
-                "Hello! My name is <span class="font-bold text-amber-700" id="sp-name">[Name]</span>. I am <span class="font-bold text-purple-700" id="sp-age">[Age]</span> years old. My favorite color is <span class="font-bold text-emerald-700" id="sp-color">[Color]</span>, and my favorite number is <span class="font-bold text-rose-700" id="sp-number">[Number]</span>.<span id="sp-level2-extra"></span>"
-            </div>
-        </div>
-
-        <!-- Full Speaking Helper Box -->
-        <div class="mt-6 bg-white/70 backdrop-blur-md rounded-2xl p-4 border border-indigo-100 shadow-md">
-            <div class="flex items-center justify-between gap-2 mb-2">
-                <h3 class="text-base font-bold text-indigo-900 flex items-center gap-2">
-                    <i class="fa-solid fa-comments text-indigo-500"></i> Sprechhilfe für die Vorstellung:
-                </h3>
-                <button onclick="readProfile()" title="Vorlesen lassen" class="bounce-btn bg-white hover:bg-indigo-50 text-indigo-600 font-bold px-3 py-1.5 rounded-xl shadow-sm border border-indigo-200 flex items-center gap-2 text-sm cursor-pointer">
-                    <i class="fa-solid fa-volume-high text-indigo-500"></i>
-                    <span>Vorlesen</span>
-                </button>
-            </div>
-            <div id="speechHelperText" class="text-black text-sm md:text-base font-medium leading-relaxed bg-indigo-50/50 p-3 rounded-xl border border-indigo-100">
-                "Hello! My name is <span class="font-bold text-amber-700" id="sp-name">[Name]</span>. I am <span class="font-bold text-purple-700" id="sp-age">[Age]</span> years old. My favorite color is <span class="font-bold text-emerald-700" id="sp-color">[Color]</span>. My favorite number is <span class="font-bold text-rose-700" id="sp-number">[Number]</span>, and my favorite hobby is <span class="font-bold text-sky-700" id="sp-hobby">[Hobby]</span>.<span id="sp-level2-extra"></span>"
+                "Hello! My name is <span class="font-bold text-amber-700" id="sp-name">[Name]</span>. I am <span class="font-bold text-purple-700" id="sp-age">[Age]</span> years old. My favourite colour is <span class="font-bold text-emerald-700" id="sp-color">[Colour]</span>, my favourite number is <span class="font-bold text-rose-700" id="sp-number">[Number]</span>, and my telephone number is <span class="font-bold text-indigo-700" id="sp-phone">[Phone]</span>.<span id="sp-level2-extra"></span>"
             </div>
         </div>
 
@@ -352,10 +343,10 @@
             tasks: [
                 { level: 1, text: "🤝 <b>Partner Task:</b> Stell dich deinem Sitznachbarn vor! Er/Sie muss deinen Namen und dein Alter wiederholen." },
                 { level: 1, text: "🔍 <b>Search Task:</b> Finde jemanden in der Klasse, der dieselbe Lieblingsfarbe hat wie du!" },
-                { level: 1, text: "❓ <b>Question Time:</b> Frage deinen Partner: <i>'What is your name?'</i> und <i>'How old are you?'</i>" },
-                { level: 2, text: "💬 <b>Interview Task:</b> Frage deinen Partner: <i>'What is your favorite number?'</i> und <i>'Do you have a pet?'</i>" },
+                { level: 1, text: "❓ <b>Question Time:</b> Frage deinen Partner: <i>'What is your name?'</i> und <i>'What is your telephone number?'</i>" },
+                { level: 2, text: "💬 <b>Interview Task:</b> Frage deinen Partner: <i>'What is your favourite number?'</i> und <i>'Do you have a pet?'</i>" },
                 { level: 2, text: "🏆 <b>Comparison:</b> Vergleicht eure Lieblingszahlen. Wer hat die höhere Zahl? (<i>'My number is bigger!'</i>)" },
-                { level: 2, text: "🎭 <b>Roleplay:</b> Fragt euch gegenseitig nach eurem Lieblingsessen (<i>'What's your favorite food?'</i>)." }
+                { level: 2, text: "🎭 <b>Roleplay:</b> Fragt euch gegenseitig nach eurem Lieblingsessen (<i>'What's your favourite food?'</i>)." }
             ]
         };
 
@@ -371,6 +362,7 @@
             age: 10,
             color: activeData.colors[0],
             number: 7,
+            phone: "58291",
             pet: activeData.pets[0],
             food: activeData.foods[0],
             avatar: "👦"
@@ -399,6 +391,11 @@
             return array[Math.floor(Math.random() * array.length)];
         }
 
+        function generatePhoneNumber() {
+            // Generates a 5-digit random string (e.g. 48291)
+            return Math.floor(10000 + Math.random() * 90000).toString();
+        }
+
         function rollAvatar() {
             currentProfile.avatar = getRandomItem(avatars);
             document.getElementById('avatarEmoji').innerText = currentProfile.avatar;
@@ -420,6 +417,7 @@
             currentProfile.age = getRandomItem(currentLevel === 1 ? activeData.lvl1Ages : activeData.lvl2Ages);
             currentProfile.color = getRandomItem(activeData.colors);
             currentProfile.number = getRandomItem(currentLevel === 1 ? activeData.lvl1Numbers : activeData.lvl2Numbers);
+            currentProfile.phone = generatePhoneNumber();
             currentProfile.pet = getRandomItem(activeData.pets);
             currentProfile.food = getRandomItem(activeData.foods);
             rollAvatar();
@@ -435,6 +433,7 @@
             document.getElementById('val-color').innerText = currentProfile.color.name;
             document.getElementById('colorBadge').style.backgroundColor = currentProfile.color.hex;
             document.getElementById('val-number').innerText = currentProfile.number;
+            document.getElementById('val-phone').innerText = currentProfile.phone;
 
             document.getElementById('val-pet').innerText = currentProfile.pet.text;
             document.getElementById('val-pet-icon').innerText = currentProfile.pet.icon;
@@ -446,10 +445,11 @@
             document.getElementById('sp-age').innerText = currentProfile.age;
             document.getElementById('sp-color').innerText = currentProfile.color.name;
             document.getElementById('sp-number').innerText = currentProfile.number;
+            document.getElementById('sp-phone').innerText = currentProfile.phone.split('').join(' ');
 
             const extraSpeech = document.getElementById('sp-level2-extra');
             if (currentLevel === 2) {
-                extraSpeech.innerHTML = ` I have a <span class="font-bold text-teal-700">${currentProfile.pet.text}</span>, and my favorite food is <span class="font-bold text-orange-700">${currentProfile.food.text}</span>.`;
+                extraSpeech.innerHTML = ` I have a <span class="font-bold text-teal-700">${currentProfile.pet.text}</span>, and my favourite food is <span class="font-bold text-orange-700">${currentProfile.food.text}</span>.`;
             } else {
                 extraSpeech.innerHTML = "";
             }
@@ -458,12 +458,14 @@
         function readProfile() {
             if ('speechSynthesis' in window) {
                 window.speechSynthesis.cancel();
-                let textToRead = `Hello! My name is ${currentProfile.name}. I am ${currentProfile.age} years old. My favorite color is ${currentProfile.color.name}. My favorite number is ${currentProfile.number}.`;
+                // Speak numbers digit by digit for telephone number
+                const phoneDigits = currentProfile.phone.split('').join(' ');
+                let textToRead = `Hello! My name is ${currentProfile.name}. I am ${currentProfile.age} years old. My favourite colour is ${currentProfile.color.name}. My favourite number is ${currentProfile.number}. My telephone number is ${phoneDigits}.`;
                 if (currentLevel === 2) {
-                    textToRead += ` I have a ${currentProfile.pet.text}, and my favorite food is ${currentProfile.food.text}.`;
+                    textToRead += ` I have a ${currentProfile.pet.text}, and my favourite food is ${currentProfile.food.text}.`;
                 }
                 const utterance = new SpeechSynthesisUtterance(textToRead);
-                utterance.lang = 'en-US';
+                utterance.lang = 'en-GB';
                 utterance.rate = 0.85;
                 window.speechSynthesis.speak(utterance);
             }
